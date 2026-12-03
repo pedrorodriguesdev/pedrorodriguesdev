@@ -1,0 +1,29 @@
+name: GitHub profile stats
+
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+
+      - name: Generate profile stats SVG
+        uses: cicirello/user-statistician@v1
+        with:
+          image-file: images/userstats.svg
+          custom-title: GitHub activity · Pedro Rodrigues
+          colors: "#0B1020 #28314A #8B5CF6 #9AA8FF #E5E7EB"
+          locale: pt
+          max-languages: 8
+          hide-keys: following, sponsoring, private
+          category-order: general, repositories, contributions, languages
+          commit-message: Atualiza estatísticas do perfil
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

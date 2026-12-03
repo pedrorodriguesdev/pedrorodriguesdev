@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="240" viewBox="0 0 1000 240" role="img" aria-labelledby="title description">
+  <title id="title">Estatísticas do GitHub em preparação</title>
+  <desc id="description">O card de estatísticas será gerado pelo GitHub Actions após a primeira execução manual do workflow.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1020"/>
+      <stop offset="1" stop-color="#17132E"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="1" stop-color="#60A5FA"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="998" height="238" rx="18" fill="url(#background)" stroke="#28314A" stroke-width="2"/>
+  <rect x="1" y="1" width="5" height="238" rx="2" fill="url(#accent)"/>
+  <circle cx="74" cy="120" r="28" fill="#8B5CF6" fill-opacity=".14" stroke="#8B5CF6" stroke-opacity=".55"/>
+  <path d="M74 101v19l13 8" fill="none" stroke="#B9A1FF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="126" y="105" fill="#F4F7FF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="25" font-weight="700">Estatísticas do perfil em preparação</text>
+  <text x="126" y="143" fill="#B8C0D4" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="16">O GitHub Actions vai gerar um resumo de repositórios, contribuições e linguagens.</text>
+  <text x="126" y="176" fill="#9AA8FF" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif" font-size="14">Depois de publicar, execute “GitHub profile stats” na aba Actions para carregar os dados.</text>
+  <text x="950" y="213" text-anchor="end" fill="#68738D" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12">PEDRORODRIGUESDEV · PROFILE METRICS</text>
+</svg>

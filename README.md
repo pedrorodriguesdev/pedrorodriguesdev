@@ -84,15 +84,16 @@ IA aplicada a problemas do dia a dia, automação de tarefas e boas decisões de
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=pedrorodriguesdev&show_icons=true&hide_border=true&bg_color=0B1020&title_color=9AA8FF&icon_color=8B5CF6&text_color=E5E7EB&cache_seconds=86400" alt="Resumo das estatísticas públicas do GitHub de Pedro Rodrigues" width="49%" />
-  <img src="https://streak-stats.demolab.com/?user=pedrorodriguesdev&theme=transparent&hide_border=true&background=0B1020&ring=8B5CF6&fire=9AA8FF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=9CA3AF" alt="Dias consecutivos e histórico de contribuições públicas no GitHub" width="49%" />
+  <a href="https://github.com/pedrorodriguesdev">
+    <img src="images/userstats.svg" alt="Estatísticas de repositórios, contribuições e linguagens públicas de Pedro Rodrigues" width="100%" />
+  </a>
 </p>
+
+<p align="center"><sub>Este card é gerado no próprio GitHub Actions e atualizado diariamente. Na primeira publicação, abra <strong>Actions → GitHub profile stats → Run workflow</strong> para gerar os dados iniciais.</sub></p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrorodriguesdev&layout=compact&hide_border=true&bg_color=0B1020&title_color=9AA8FF&text_color=E5E7EB&langs_count=6&card_width=500&cache_seconds=86400" alt="Linguagens mais presentes nos repositórios públicos" width="70%" />
+  <img src="https://streak-stats.demolab.com/?user=pedrorodriguesdev&theme=transparent&hide_border=true&background=0B1020&ring=8B5CF6&fire=9AA8FF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=9CA3AF" alt="Sequência atual e maior sequência de dias com contribuições no GitHub" width="70%" />
 </p>
-
-<p align="center"><sub>Os cards consultam serviços externos. A sequência de contribuições e as linguagens refletem apenas os dados que esses serviços conseguem ler nos repositórios públicos.</sub></p>
 
 ### Sobre os projetos fixados
 
