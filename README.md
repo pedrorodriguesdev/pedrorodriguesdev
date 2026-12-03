@@ -1,22 +1,24 @@
-<!-- Header visual: faixa SVG customizada, renderizada pelo GitHub -->
+<!-- Identidade visual: exploração espacial, sistemas e IA aplicada -->
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:080B16,50:111936,100:24134F&text=PEDRO%20RODRIGUES&fontColor=F4F7FF&fontSize=42&fontAlignY=43&desc=SOFTWARE%20%7C%20AI%20%7C%20PRODUCTS&descAlignY=65&descSize=14&animation=fadeIn"
-    alt="Pedro Rodrigues — Software, AI and Products"
+    src="https://capsule-render.vercel.app/api?type=rect&height=220&color=0:070A12,45:111936,100:24134F&text=PEDRO%20RODRIGUES&fontColor=F4F7FF&fontSize=44&fontAlignY=42&desc=SOFTWARE%20%E2%80%A2%20APPLIED%20AI%20%E2%80%A2%20DIGITAL%20PRODUCTS&descAlignY=65&descSize=14&animation=fadeIn"
+    alt="Pedro Rodrigues — Software, Applied AI, Digital Products"
     width="100%"
   />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3200&pause=900&color=8B9DFF&center=true&vCenter=true&width=650&lines=Aprendendo+com+intencao.+Construindo+com+proposito.;Tecnologia+%2B+negocios+%2B+curiosidade." alt="Aprendendo com intenção. Construindo com propósito." />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=3200&pause=900&color=9AA8FF&center=true&vCenter=true&width=720&lines=IDEATE+%2F+BUILD+%2F+AUTOMATE+%2F+ITERATE;TECHNOLOGY+MEETS+BUSINESS+AND+HUMAN+NEEDS;CURIOUS+BY+NATURE.+BUILDER+BY+CHOICE." alt="Ideate, build, automate, iterate. Technology meets business and human needs." />
 </p>
 
-<h1 align="center">Olá, eu sou o Pedro 👋</h1>
+<h1 align="center">Olá, eu sou o Pedro.</h1>
 
 <p align="center">
-  Estudante de Desenvolvimento de Sistemas no <strong>SENAI</strong> e de <strong>Administração</strong>.<br/>
-  Exploro como software, inteligência artificial e visão de negócios podem virar produtos úteis.
+  Técnico em Desenvolvimento de Sistemas e formado em Administração.<br/>
+  Conecto software, IA aplicada e visão de negócios para criar produtos digitais úteis.
 </p>
+
+<p align="center"><code>PRODUCT THINKING&nbsp; / &nbsp;SYSTEMS BUILDING&nbsp; / &nbsp;CONTINUOUS EVOLUTION</code></p>
 
 <p align="center">
   <a href="https://github.com/pedrorodriguesdev">
@@ -28,12 +30,12 @@
 
 ## About me
 
-Estou construindo minha base em programação e arquitetura de sistemas, aprendendo ao transformar ideias em projetos que funcionam. Meu foco é crescer com consistência, entender os problemas por trás do código e criar soluções com valor real.
+Minha formação técnica em Desenvolvimento de Sistemas e minha formação em Administração se encontram no interesse por produtos digitais: entender o problema, pensar na solução e transformar ideias em software. Sigo aprofundando programação e arquitetura de sistemas com foco em aplicações reais.
 
-- 🎓 Desenvolvimento de Sistemas no SENAI e Administração
-- 🧩 Interesses em desenvolvimento Full Stack, IA aplicada e automação
-- 📦 Quero criar produtos digitais conectando tecnologia, negócios e experiência do usuário
-- 🌌 Curiosidade por inovação, empreendedorismo e exploração espacial
+- **Construção:** desenvolvimento web, sistemas e produtos digitais
+- **Exploração:** inteligência artificial aplicada, automação e arquitetura de software
+- **Visão:** empreendedorismo, inovação e conexão entre tecnologia e negócios
+- **Curiosidade:** exploração espacial e tecnologias que ampliam o que é possível
 
 ## What I'm building
 
@@ -60,9 +62,9 @@ Estou construindo minha base em programação e arquitetura de sistemas, aprende
 
 > O repositório **IA-Fimap** não está público no momento, então não o listo como projeto aberto. Tenho interesse em IA aplicada a produtos e sigo explorando esse caminho.
 
-## Tech stack
+## Technology stack
 
-Tecnologias que aparecem nos meus projetos públicos e estudos:
+Tecnologias presentes nos meus projetos públicos e estudos:
 
 <p align="center">
   <img src="https://img.shields.io/badge/JavaScript-1E1E1E?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
