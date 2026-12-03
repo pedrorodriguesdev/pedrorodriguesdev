@@ -37,11 +37,26 @@ Estou construindo minha base em programação e arquitetura de sistemas, aprende
 
 ## What I'm building
 
-| Projeto | Sobre |
-| --- | --- |
-| [**FIMAP — Frontend**](https://github.com/pedrorodriguesdev/Frontend-FIMAP-Fork) | Interface pública de uma plataforma de gestão financeira pessoal. O repositório documenta a área de recomendações de IA integrada ao produto. |
-| [**Elevon**](https://github.com/pedrorodriguesdev/Linkei---Site-Afiliado) | Plataforma de descoberta e indicação de produtos digitais, com foco em apresentação visual e experiência de navegação. |
-| [**Portfolio**](https://github.com/pedrorodriguesdev/pedro-rodrigues-portfolio) | Um espaço para reunir projetos e seguir evoluindo minha presença como desenvolvedor. |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pedrorodriguesdev/Frontend-FIMAP-Fork">FIMAP · Frontend</a></h3>
+      <p>Interface pública de uma plataforma de gestão financeira pessoal. O repositório documenta uma área de recomendações com IA integrada ao produto.</p>
+      <p><img src="https://img.shields.io/badge/Vue.js-frontend-42B883?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue.js frontend" /> <img src="https://img.shields.io/badge/TypeScript-typed-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/pedrorodriguesdev/Linkei---Site-Afiliado">Elevon</a></h3>
+      <p>Plataforma de descoberta e indicação de produtos digitais, com atenção à apresentação visual e à experiência de navegação.</p>
+      <p><img src="https://img.shields.io/badge/React-UI-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React" /> <img src="https://img.shields.io/badge/TypeScript-typed-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/pedrorodriguesdev/pedro-rodrigues-portfolio">Portfolio</a></h3>
+      <p>Repositório público do meu portfólio e da minha evolução como desenvolvedor.</p>
+    </td>
+  </tr>
+</table>
 
 > O repositório **IA-Fimap** não está público no momento, então não o listo como projeto aberto. Tenho interesse em IA aplicada a produtos e sigo explorando esse caminho.
 
@@ -66,16 +81,22 @@ Tecnologias que aparecem nos meus projetos públicos e estudos:
 
 IA aplicada a problemas do dia a dia, automação de tarefas e boas decisões de arquitetura. Também estou desenvolvendo minha compreensão de como validar ideias e construir produtos digitais sustentáveis.
 
-## GitHub at a glance
+## GitHub activity
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=pedrorodriguesdev&show_icons=true&hide_border=true&bg_color=0B1020&title_color=9AA8FF&icon_color=8B5CF6&text_color=E5E7EB&rank_icon=github" alt="Estatísticas públicas do GitHub" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrorodriguesdev&layout=compact&hide_border=true&bg_color=0B1020&title_color=9AA8FF&text_color=E5E7EB&langs_count=6" alt="Linguagens dos repositórios públicos" />
+  <img src="https://github-readme-stats.vercel.app/api?username=pedrorodriguesdev&show_icons=true&hide_border=true&bg_color=0B1020&title_color=9AA8FF&icon_color=8B5CF6&text_color=E5E7EB&cache_seconds=86400" alt="Resumo das estatísticas públicas do GitHub de Pedro Rodrigues" width="49%" />
+  <img src="https://streak-stats.demolab.com/?user=pedrorodriguesdev&theme=transparent&hide_border=true&background=0B1020&ring=8B5CF6&fire=9AA8FF&currStreakLabel=E5E7EB&sideLabels=9CA3AF&dates=9CA3AF" alt="Dias consecutivos e histórico de contribuições públicas no GitHub" width="49%" />
 </p>
 
 <p align="center">
-  <sub>Os cards são gerados por um serviço externo e podem levar um tempo para carregar.</sub>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedrorodriguesdev&layout=compact&hide_border=true&bg_color=0B1020&title_color=9AA8FF&text_color=E5E7EB&langs_count=6&card_width=500&cache_seconds=86400" alt="Linguagens mais presentes nos repositórios públicos" width="70%" />
 </p>
+
+<p align="center"><sub>Os cards consultam serviços externos. A sequência de contribuições e as linguagens refletem apenas os dados que esses serviços conseguem ler nos repositórios públicos.</sub></p>
+
+### Sobre os projetos fixados
+
+Os cards acima destacam projetos diretamente no README. A seção **Pinned** do GitHub é configurada separadamente no perfil e não pode ser alterada editando este arquivo. Recomendo fixar **Frontend-FIMAP-Fork**, **Linkei---Site-Afiliado** e **pedro-rodrigues-portfolio** para manter os destaques alinhados. O GitHub permite escolher e reordenar até seis repositórios ou gists em **Customize your pins**.
 
 ---
 
